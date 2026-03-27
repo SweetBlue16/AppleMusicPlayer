@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Music Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>Menú</h2>
+            <ul>
+                <li class="active">Escuchar ahora</li>
+                <li>Explorar</li>
+                <li>Radio</li>
+            </ul>
+            <h2>Biblioteca</h2>
+            <ul>
+                <li>Añadido recientemente</li>
+                <li>Artistas</li>
+                <li>Álbumes</li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h1>Top Canciones Globales</h1>
+            <p>Bienvenido a tu biblioteca musical. Selecciona una canción de la playlist para comenzar a reproducirla.</p>
+            <table class="song-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Título</th>
+                        <th>Artista</th>
+                        <th>Álbum</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="song-table-body">
+                </tbody>
+            </table>
+        </main>
+    </div>
+    <footer class="player">
+        <div class="now-playing">
+            <img id="current-song-cover" src="" alt="Portada" class="player-cover" style="display: none;">
+            <div class="song-info">
+                <span id="current-song-title">Selecciona una canción</span>
+                <span id="current-song-artist"></span>
+            </div>
+        </div>
+        <button id="play-pause-btn" class="control-btn" disabled>▶</button>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
