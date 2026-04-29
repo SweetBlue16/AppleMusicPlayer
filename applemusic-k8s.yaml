@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: applemusic-deploy
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: applemusic
+  template:
+    metadata:
+      labels:
+        app: applemusic
+    spec:
+      containers:
+        - name: applemusic-container
+          image: applemusic:clase
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: applemusic-service
+spec:
+  selector:
+    app: applemusic
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
